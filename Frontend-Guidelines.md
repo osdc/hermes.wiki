@@ -41,8 +41,8 @@ P.S.: We decided to stick to the palette I chose for at least as long as the MVP
 
 ## Typography
 
-Headings: Roboto  
-Text: Roboto Slab
+Headings: Roboto Slab
+Text: Roboto
 
 ### Font Sizes: 
 Body: 16px  
