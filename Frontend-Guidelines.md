@@ -22,17 +22,9 @@ Layout type: flexbox
 
 The following breakpoints are used for the layout based on screen width:
 
-1. Size < 768px (Small Devices [Mobile Phones])
-
-Single-Column Layout.
-
-2. 768px <= Size <= 992px (Medium Devices [Tablets and Desktops respectively])
-
-Two-column Layout with size of the container equal to the screen size.
-
-3. Size > 992px (Large Devices [Desktops])
-
-Two-column layout with size of the container equal to 992px.
+1. Size < 768px (Small Devices [Mobile Phones]): Single-Column Layout.
+2. 768px <= Size <= 992px (Medium Devices [Tablets and Desktops respectively]): Two-column Layout with size of the container equal to the screen size.
+3. Size > 992px (Large Devices [Desktops]): Two-column layout with size of the container equal to 992px.
 
 ## Color
 
