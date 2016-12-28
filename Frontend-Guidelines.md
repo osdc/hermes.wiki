@@ -8,13 +8,13 @@
 
 * SVGs are to be used wherever possible.
 
-* Keep things **simple**-- prefer CSS over JS any day (see [this document](https://github.com/you-dont-need/You-Dont-Need-Javascript) as a reference):
+* Keep things **simple** -- prefer CSS over JS any day (see [this document](https://github.com/you-dont-need/You-Dont-Need-Javascript) as a reference):
 
     * Animations.
 
     * `More to be added`
 
-* **Tech stack:** HTML5, CSS3 (SCSS), JS (ReactJS + Redux), Webpack, NodeJS, ~CSS Libraries/Frameworks, Jquery~
+* **Tech stack:** HTML5, CSS3 (SCSS), JS (ReactJS + Redux), Webpack, NodeJS, ~~CSS Libraries/Frameworks, Jquery~~
 
 ## Layout
 
