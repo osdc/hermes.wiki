@@ -22,9 +22,12 @@ Layout type: flexbox
 
 The following breakpoints are used for the layout based on screen width:
 
-1. Size < 768px (Small Devices [Mobile Phones]): Single-Column Layout.
-2. 768px <= Size <= 992px (Medium Devices [Tablets and Desktops respectively]): Two-column Layout with size of the container equal to the screen size.
-3. Size > 992px (Large Devices [Desktops]): Two-column layout with size of the container equal to 992px.
+1. Size < 768px (Small Devices [Mobile Phones])  
+Single-Column Layout.
+2. 768px <= Size <= 992px (Medium Devices [Tablets and Desktops respectively])  
+Two-column Layout with size of the container equal to the screen size.
+3. Size > 992px (Large Devices [Desktops])  
+Two-column layout with size of the container equal to 992px.
 
 ## Color
 
@@ -38,15 +41,14 @@ P.S.: We decided to stick to the palette I chose for at least as long as the MVP
 
 ## Typography
 
-Headings: Roboto
-
+Headings: Roboto  
 Text: Roboto Slab
 
 ### Font Sizes: 
-Body: 16px
-H4: 21px
-H3: 28px
-H2: 36px
+Body: 16px  
+H4: 21px  
+H3: 28px  
+H2: 36px  
 H1: 48px
 
 ### References:
