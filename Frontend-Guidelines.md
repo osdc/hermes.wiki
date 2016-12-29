@@ -38,7 +38,7 @@ Apart from these two major colors, we’d be using multiple shades of grey for u
 ![Palette](https://coolors.co/export/png/2196f3-403f4c-e84855-f9dc5c-efbcd5)
 
 Primary: #2196f3  
-Dark/Grey: #403f4c
+Dark/Grey: #403f4c  
 Accent: #e84855
 
 ## Typography
