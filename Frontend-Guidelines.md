@@ -35,9 +35,11 @@ Two colors - a primary color for use on the entire website. Different shades of 
 
 Apart from these two major colors, we’d be using multiple shades of grey for use as dividers, footer background, help text etc.
 
-I really liked the first three colors of [This palette I randomly generated](https://coolors.co/export/png/2196f3-403f4c-e84855-f9dc5c-efbcd5). The Blue could work as a good primary color and the red as the accent. The black-grey would work well as the color of the footer.
+![Palette](https://coolors.co/export/png/2196f3-403f4c-e84855-f9dc5c-efbcd5)
 
-P.S.: We decided to stick to the palette I chose for at least as long as the MVP release.
+Primary: #2196f3  
+Dark/Grey: #403f4c
+Accent: #e84855
 
 ## Typography
 
